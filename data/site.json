@@ -1,132 +1,132 @@
 {
- "brand": "Rosella Beauty",
- "logo": "/images/logo.svg",
- "whatsapp": "[NUMBER]",
- "offer": "Season's greetings \u2022 Order easily on WhatsApp",
- "facebook": "https://facebook.com/",
- "instagram": "https://instagram.com/",
- "youtube": "https://youtube.com/",
- "tagline": "Makeup, skincare and little extras for every day.",
- "payment": "We accept bKash and Nagad.",
- "slides": [
-  {
-   "label": "",
-   "title": "",
-   "text": "",
-   "image": "/images/hero-main.jpg"
-  }
- ],
- "highlights": [
-  {
-   "title": "WhatsApp ordering",
-   "text": "Confirm your order by chat"
+  "slides": [
+    {
+      "label": "",
+      "title": "",
+      "text": "",
+      "image": "/images/hero-main.jpg"
+    }
+  ],
+  "christmas": true,
+  "youtube": "https://youtube.com/",
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About Us",
+      "body": "Rosella Beauty is a small online shop for makeup, skincare and accessories. Browse, pick your favourites and send your order on WhatsApp."
+    },
+    {
+      "slug": "blog",
+      "title": "Blog",
+      "body": "New posts are coming soon."
+    },
+    {
+      "slug": "track",
+      "title": "Track Your Order",
+      "body": "To check on your order, message us on WhatsApp with your name and phone number."
+    },
+    {
+      "slug": "shipping",
+      "title": "Shipping Policy",
+      "body": "We confirm your delivery area, delivery charge and expected time on WhatsApp before your order is final."
+    },
+    {
+      "slug": "returns",
+      "title": "Return & Refund",
+      "body": "If there is a problem with your order, message us on WhatsApp with your order details and a photo. Ask about return or exchange options before you order."
+    },
+    {
+      "slug": "terms",
+      "title": "Terms & Conditions",
+      "body": "An order is final once we confirm it on WhatsApp. Prices and availability are confirmed at that time."
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy Policy",
+      "body": "Your cart and wishlist are saved in your browser. Contact and newsletter details are collected through Netlify Forms. Order details are sent to us on WhatsApp. We use them to handle your request."
+    },
+    {
+      "slug": "faqs",
+      "title": "FAQs",
+      "body": "How do I order? Add items to your cart and send the order on WhatsApp.\n\nHow do I pay? By bKash or Nagad. Please pay after we confirm your total on WhatsApp.\n\nCan I choose a shade? Yes, on the product page."
+    }
+  ],
+  "payment": "We accept bKash and Nagad.",
+  "facebook": "https://facebook.com/",
+  "brand": "Rosella Beauty",
+  "logo": "/images/logo.svg",
+  "banner": {
+    "label": "Christmas gifting",
+    "title": "Gifts to unwrap with joy",
+    "text": "Skincare, makeup and accessories for someone special.",
+    "image": "/images/banner.jpg"
   },
-  {
-   "title": "Shade options",
-   "text": "Pick your shade before ordering"
-  },
-  {
-   "title": "Gift sets",
-   "text": "A box of little treats"
-  },
-  {
-   "title": "Easy browsing",
-   "text": "Search and filter products"
-  }
- ],
- "categories": [
-  {
-   "name": "Face",
-   "image": "/images/face.jpg"
-  },
-  {
-   "name": "Eyes",
-   "image": "/images/eyes.jpg"
-  },
-  {
-   "name": "Lips",
-   "image": "/images/lips.jpg"
-  },
-  {
-   "name": "Skincare",
-   "image": "/images/skincare.jpg"
-  },
-  {
-   "name": "Accessories",
-   "image": "/images/accessories.jpg"
-  },
-  {
-   "name": "Gift Sets",
-   "image": "/images/gift-sets.jpg"
-  }
- ],
- "banner": {
-  "label": "Christmas gifting",
-  "title": "Gifts to unwrap with joy",
-  "text": "Skincare, makeup and accessories for someone special.",
-  "image": "/images/banner.jpg"
- },
- "services": [
-  {
-   "title": "Delivery",
-   "text": "Area and charge confirmed on WhatsApp"
-  },
-  {
-   "title": "Returns",
-   "text": "Message us about any order issue"
-  },
-  {
-   "title": "Secure ordering",
-   "text": "Confirm your order on WhatsApp"
-  },
-  {
-   "title": "Support",
-   "text": "Chat with us on WhatsApp"
-  }
- ],
- "pages": [
-  {
-   "slug": "about",
-   "title": "About Us",
-   "body": "Rosella Beauty is a small online shop for makeup, skincare and accessories. Browse, pick your favourites and send your order on WhatsApp."
-  },
-  {
-   "slug": "blog",
-   "title": "Blog",
-   "body": "New posts are coming soon."
-  },
-  {
-   "slug": "track",
-   "title": "Track Your Order",
-   "body": "To check on your order, message us on WhatsApp with your name and phone number."
-  },
-  {
-   "slug": "shipping",
-   "title": "Shipping Policy",
-   "body": "We confirm your delivery area, delivery charge and expected time on WhatsApp before your order is final."
-  },
-  {
-   "slug": "returns",
-   "title": "Return & Refund",
-   "body": "If there is a problem with your order, message us on WhatsApp with your order details and a photo. Ask about return or exchange options before you order."
-  },
-  {
-   "slug": "terms",
-   "title": "Terms & Conditions",
-   "body": "An order is final once we confirm it on WhatsApp. Prices and availability are confirmed at that time."
-  },
-  {
-   "slug": "privacy",
-   "title": "Privacy Policy",
-   "body": "Your cart and wishlist are saved in your browser. Contact and newsletter details are collected through Netlify Forms. Order details are sent to us on WhatsApp. We use them to handle your request."
-  },
-  {
-   "slug": "faqs",
-   "title": "FAQs",
-   "body": "How do I order? Add items to your cart and send the order on WhatsApp.\n\nHow do I pay? By bKash or Nagad. Please pay after we confirm your total on WhatsApp.\n\nCan I choose a shade? Yes, on the product page."
-  }
- ],
- "bkash": "",
- "nagad": "",
- "christmas": true
+  "bkash": "01911357475",
+  "tagline": "Makeup, skincare and little extras for every day.",
+  "whatsapp": "8801911357475",
+  "instagram": "https://instagram.com/",
+  "nagad": "",
+  "categories": [
+    {
+      "name": "Face",
+      "image": "/images/face.jpg"
+    },
+    {
+      "name": "Eyes",
+      "image": "/images/eyes.jpg"
+    },
+    {
+      "name": "Lips",
+      "image": "/images/lips.jpg"
+    },
+    {
+      "name": "Skincare",
+      "image": "/images/skincare.jpg"
+    },
+    {
+      "name": "Accessories",
+      "image": "/images/accessories.jpg"
+    },
+    {
+      "name": "Gift Sets",
+      "image": "/images/gift-sets.jpg"
+    }
+  ],
+  "offer": "Season's greetings • Order easily on WhatsApp",
+  "services": [
+    {
+      "title": "Delivery",
+      "text": "Area and charge confirmed on WhatsApp"
+    },
+    {
+      "title": "Returns",
+      "text": "Message us about any order issue"
+    },
+    {
+      "title": "Secure ordering",
+      "text": "Confirm your order on WhatsApp"
+    },
+    {
+      "title": "Support",
+      "text": "Chat with us on WhatsApp"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "WhatsApp ordering",
+      "text": "Confirm your order by chat"
+    },
+    {
+      "title": "Shade options",
+      "text": "Pick your shade before ordering"
+    },
+    {
+      "title": "Gift sets",
+      "text": "A box of little treats"
+    },
+    {
+      "title": "Easy browsing",
+      "text": "Search and filter products"
+    }
+  ]
 }
