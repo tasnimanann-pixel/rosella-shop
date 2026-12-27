@@ -1,0 +1,131 @@
+{
+ "products": [
+  {
+   "id": "liquid-foundation",
+   "name": "Everyday Liquid Foundation",
+   "category": "Face",
+   "price": 850,
+   "stock": 10,
+   "image": "/images/liquid-foundation.jpg",
+   "featured": true,
+   "collection": "Daily Makeup",
+   "shades": [
+    "Light",
+    "Medium",
+    "Deep"
+   ],
+   "description": "Liquid foundation. Choose your shade.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "cream-blush",
+   "name": "Rose Cream Blush",
+   "category": "Face",
+   "price": 450,
+   "stock": 10,
+   "image": "/images/cream-blush.jpg",
+   "featured": true,
+   "collection": "Rose Edit",
+   "shades": [
+    "Rose",
+    "Peach"
+   ],
+   "description": "Cream blush in a jar.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "eyeshadow-palette",
+   "name": "Dusty Rose Eyeshadow Palette",
+   "category": "Eyes",
+   "price": 950,
+   "stock": 10,
+   "image": "/images/eyeshadow-palette.jpg",
+   "featured": true,
+   "collection": "Rose Edit",
+   "shades": [],
+   "description": "Eyeshadow palette with pink and brown tones.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "matte-lipstick",
+   "name": "Teddy Rose Matte Lipstick",
+   "category": "Lips",
+   "price": 350,
+   "stock": 10,
+   "image": "/images/matte-lipstick.jpg",
+   "featured": true,
+   "collection": "Rose Edit",
+   "shades": [
+    "Nude",
+    "Berry",
+    "Red"
+   ],
+   "description": "Matte lipstick.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "face-serum",
+   "name": "Niacinamide Serum",
+   "category": "Skincare",
+   "price": 799,
+   "stock": 10,
+   "image": "/images/face-serum.jpg",
+   "featured": true,
+   "collection": "Daily Care",
+   "shades": [],
+   "description": "Face serum with a dropper.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "face-wash",
+   "name": "Hydrating Face Wash",
+   "category": "Skincare",
+   "price": 499,
+   "stock": 10,
+   "image": "/images/face-wash.jpg",
+   "featured": true,
+   "collection": "Daily Care",
+   "shades": [],
+   "description": "Face wash in a tube.",
+   "ingredients": "Please check the product pack, or ask us on WhatsApp before ordering.",
+   "reviews": []
+  },
+  {
+   "id": "satin-scrunchie",
+   "name": "Satin Scrunchie",
+   "category": "Accessories",
+   "price": 150,
+   "stock": 10,
+   "image": "/images/satin-scrunchie.jpg",
+   "featured": true,
+   "collection": "Little Treats",
+   "shades": [
+    "Brown",
+    "Cream",
+    "Pink"
+   ],
+   "description": "Satin scrunchie for your hair.",
+   "ingredients": "",
+   "reviews": []
+  },
+  {
+   "id": "gift-box",
+   "name": "Pink Surprise Gift Box",
+   "category": "Gift Sets",
+   "price": 1500,
+   "stock": 10,
+   "image": "/images/gift-box.jpg",
+   "featured": true,
+   "collection": "Little Treats",
+   "shades": [],
+   "description": "A gift box of beauty and accessory items.",
+   "ingredients": "",
+   "reviews": []
+  }
+ ]
+}
